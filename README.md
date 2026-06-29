@@ -1,20 +1,22 @@
 # 中文 Windows 效率与开发工具清单
 
+> Windows 上值得安装的官方效率工具、终端、包管理、WSL、搜索和截图工具。
+
 ![preview](assets/preview.png)
 
-Windows 现在已经不是只能凑合写代码的系统了。PowerToys、Terminal、winget、WSL 配好之后，很多开发场景已经足够舒服。
+## Overview
 
-先把微软官方工具链用顺，再装第三方工具。系统层面的热键脚本和清理工具要谨慎。
+整理 Windows 上最值得安装的官方工具、终端、包管理、搜索、截图、剪贴板和磁盘分析工具。
 
-## 先看这几个
+本仓库只保留与主题直接相关、入口稳定、说明清晰的资源。优先收录官方文档、主流开源仓库、长期可访问的产品页面和常用工具链。
+
+## Key Resources
 
 Microsoft PowerToys / Windows Terminal / winget / WSL
 
-PowerToys、Windows Terminal、winget、Everything 是最值得先装的一组。
+## Resources
 
-## 入口
-
-| 名称 | 我为什么留它 |
+| Resource | Use case |
 | --- | --- |
 | [Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) | 微软官方效率工具合集。 |
 | [Windows Terminal](https://github.com/microsoft/terminal) | 现代 Windows 终端。 |
@@ -25,25 +27,29 @@ PowerToys、Windows Terminal、winget、Everything 是最值得先装的一组�
 | [ShareX](https://getsharex.com/) | 截图录屏和上传工具。 |
 | [WizTree](https://diskanalyzer.com/) | 磁盘空间分析工具。 |
 
-## 我的使用顺序
+## Recommended Path
 
-- 先装 PowerToys、Windows Terminal、winget。
-- 开发者再配置 WSL。
-- 文件搜索和截图工具能立刻提升效率。
+1. 先装 PowerToys、Windows Terminal、winget。
+2. 开发者再配置 WSL。
+3. 文件搜索和截图工具能立刻提升效率。
 
-## 别踩坑
+## Notes
 
-- 不要随便运行网上下载的 AHK 脚本。
-- 清理磁盘前先确认不是项目数据或缓存索引。
+- 运行第三方 AHK 脚本前需检查源码和权限。
+- 清理磁盘前先确认目标不是项目数据、索引或长期缓存。
 
-## 截图来源
+## Screenshot
 
-这张图来自公开页面：[https://github.com/microsoft/PowerToys](https://github.com/microsoft/PowerToys)。如果页面改版，截图可能会和当前官网略有出入。
+Source: [https://github.com/microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
-## 维护方式
+## Data
 
-链接数据放在 [`data/links.json`](data/links.json)。我倾向于少而准：入口失效就换，说明过时就改，不把这里做成什么都往里塞的大杂烩。
+Structured resource data is available in [`data/links.json`](data/links.json).
+
+## Contributing
+
+PRs are welcome for official links, documentation updates, screenshot refreshes, and concise use-case descriptions. Please avoid mirrors, cracked software, referral links, and unverified downloads.
 
 ## License
 
-MIT. 第三方商标、页面截图和网站内容归原权利方所有；本仓库只做中文导航和使用笔记。
+MIT. Third-party trademarks, screenshots, and website content belong to their respective owners.

@@ -1,0 +1,60 @@
+{
+  "title": "Windows 效率与开发工具",
+  "slug": "windows-productivity",
+  "category": "Windows / 效率",
+  "audience": "Windows 用户、学生、开发者",
+  "hero_url": "https://github.com/microsoft/PowerToys",
+  "summary": "整理 Windows 上最值得安装的官方工具、终端、包管理、搜索、截图、剪贴板和磁盘分析工具。",
+  "why_hot": "Windows 用户体量巨大，工具清单只要靠谱就很容易被收藏。",
+  "entries": [
+    [
+      "Microsoft PowerToys",
+      "https://learn.microsoft.com/en-us/windows/powertoys/",
+      "微软官方效率工具合集。"
+    ],
+    [
+      "Windows Terminal",
+      "https://github.com/microsoft/terminal",
+      "现代 Windows 终端。"
+    ],
+    [
+      "winget",
+      "https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+      "Windows 官方包管理器。"
+    ],
+    [
+      "WSL",
+      "https://learn.microsoft.com/en-us/windows/wsl/",
+      "Windows Subsystem for Linux。"
+    ],
+    [
+      "AutoHotkey",
+      "https://www.autohotkey.com/",
+      "自动化热键脚本。"
+    ],
+    [
+      "Everything",
+      "https://www.voidtools.com/",
+      "极速文件搜索。"
+    ],
+    [
+      "ShareX",
+      "https://getsharex.com/",
+      "截图录屏和上传工具。"
+    ],
+    [
+      "WizTree",
+      "https://diskanalyzer.com/",
+      "磁盘空间分析工具。"
+    ]
+  ],
+  "quick_start": [
+    "先装 PowerToys、Windows Terminal、winget。",
+    "开发者再配置 WSL。",
+    "文件搜索和截图工具能立刻提升效率。"
+  ],
+  "pitfalls": [
+    "不要随便运行网上下载的 AHK 脚本。",
+    "清理磁盘前先确认不是项目数据或缓存索引。"
+  ]
+}

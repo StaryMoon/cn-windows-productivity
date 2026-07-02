@@ -46,6 +46,36 @@
       "WizTree",
       "https://diskanalyzer.com/",
       "磁盘空间分析工具。"
+    ],
+    [
+      "Scoop",
+      "https://scoop.sh/",
+      "命令行包管理器。"
+    ],
+    [
+      "Chocolatey",
+      "https://chocolatey.org/",
+      "Windows 软件包管理。"
+    ],
+    [
+      "Flow Launcher",
+      "https://www.flowlauncher.com/",
+      "开源启动器。"
+    ],
+    [
+      "Ditto",
+      "https://ditto-cp.sourceforge.io/",
+      "剪贴板管理。"
+    ],
+    [
+      "Files",
+      "https://files.community/",
+      "现代文件管理器。"
+    ],
+    [
+      "EarTrumpet",
+      "https://eartrumpet.app/",
+      "应用级音量控制。"
     ]
   ],
   "quick_start": [

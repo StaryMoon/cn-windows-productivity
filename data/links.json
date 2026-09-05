@@ -76,6 +76,11 @@
       "EarTrumpet",
       "https://eartrumpet.app/",
       "应用级音量控制。"
+    ],
+    [
+      "Codex Quota Overlay",
+      "https://github.com/cpys/codex-quota-overlay",
+      "在 Windows 上查看 Codex Desktop 剩余额度与重置时间；MIT 开源的独立辅助工具，需已有 Codex 登录。"
     ]
   ],
   "quick_start": [

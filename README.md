@@ -63,6 +63,7 @@
 | Ditto | 剪贴板管理。 | [访问](https://ditto-cp.sourceforge.io/) |
 | Files | 现代文件管理器。 | [访问](https://files.community/) |
 | EarTrumpet | 应用级音量控制。 | [访问](https://eartrumpet.app/) |
+| Codex Quota Overlay | 在 Windows 上查看 Codex Desktop 剩余额度与重置时间；MIT 开源的独立辅助工具，需已有 Codex 登录。 | [访问](https://github.com/cpys/codex-quota-overlay) |
 
 ## 选型建议
 

@@ -63,6 +63,7 @@
 | Ditto | 剪贴板管理。 | [访问](https://ditto-cp.sourceforge.io/) |
 | Files | 现代文件管理器。 | [访问](https://files.community/) |
 | EarTrumpet | 应用级音量控制。 | [访问](https://eartrumpet.app/) |
+| NotchNook Windows | 在桌面顶部查看已连接的编程代理状态，暂存文件和查看剪贴板历史。支持 Windows 10 22H2 / Windows 11（x64），可试用 48 小时。 | [访问](https://notchnook.win/zh-hans) |
 
 ## 选型建议
 
